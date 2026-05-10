@@ -1,0 +1,1 @@
+Brand-owner budget update. Draft talent directly to Raw/SmackDown and plan production budgets for Monday Raw and Friday SmackDown. Static app: upload index.html, manifest.json, icons, and README.md to GitHub root.
